@@ -7,6 +7,15 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [Unreleased]
+
+### Added
+
+- **`analisis-hipotesis-competencia` skill (v1.0, Spanish)**: fixed workflow for Analysis of Competing Hypotheses (Heuer, 1999, ch. 8) intelligence reports, with deception hypothesis, Admiralty-code source grading, weighted inconsistency scoring, NATO AJP-2.1 probability yardstick, separate analytic confidence, sensitivity analysis and indicators.
+- `generar_ahc.py`: validates a `caso.json` and renders a fixed-structure `.docx` report plus an `.xlsx` matrix with live formulas; refuses to generate when a mandatory step is missing.
+- `scripts/empaquetar-skill-ahc.sh`: packages the skill as a `.zip` for claude.ai.
+- CI job `ahc-generator`: renders the example case and checks that the empty template fails validation.
+
 ## [2.1] — 2026-04-27
 
 Comprehensive expansion based on a 32-prompt smoke-test gap analysis. PASS rate moved from C-grade (1 PASS / 9 PARTIAL / 22 FAIL) to A-grade (31 PASS / 1 PARTIAL / 0 FAIL).

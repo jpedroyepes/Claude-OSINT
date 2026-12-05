@@ -1,0 +1,60 @@
+{
+  "ficha": {
+    "titulo": "",
+    "pregunta_clave": "",
+    "alcance": "",
+    "fecha": "AAAA-MM-DD",
+    "fecha_corte": "AAAA-MM-DD",
+    "analista": "",
+    "solicitante": "",
+    "difusion": "",
+    "horizonte_temporal": "",
+    "nota_ia": true
+  },
+  "conclusiones_clave": [
+    {
+      "texto": "",
+      "hipotesis": "H1",
+      "termino": "Muy probable | Probable | Tan probable como improbable | Improbable | Muy improbable",
+      "confianza": "Alta | Media | Baja",
+      "fundamento": "Evidencias E1, E3… y razonamiento breve."
+    }
+  ],
+  "hipotesis": [
+    { "id": "H1", "enunciado": "", "tipo": "principal" },
+    { "id": "H2", "enunciado": "", "tipo": "alternativa" },
+    { "id": "H3", "enunciado": "", "tipo": "engano" },
+    { "id": "H4", "enunciado": "", "tipo": "nula" }
+  ],
+  "engano_no_aplica": "",
+  "evidencias": [
+    {
+      "id": "E1",
+      "descripcion": "",
+      "tipo": "Hecho | Documento | Testimonio | Medio | Supuesto | Ausencia | Argumento",
+      "fuente": "",
+      "url": "",
+      "fecha": "",
+      "fiabilidad_fuente": "A-F",
+      "credibilidad_info": "1-6",
+      "credibilidad": "Alta | Media | Baja",
+      "relevancia": "Alta | Media | Baja",
+      "valoraciones": { "H1": "CC|C|N|I|II|NA", "H2": "", "H3": "", "H4": "" },
+      "comentario": ""
+    }
+  ],
+  "refinamiento": "",
+  "evaluacion": [
+    { "hipotesis": "H1", "estado": "Se mantiene | Abierta | Rechazada", "razonamiento": "" }
+  ],
+  "sensibilidad": [
+    { "evidencias": ["E1"], "riesgo": "", "efecto": "" }
+  ],
+  "indicadores": [
+    { "hipotesis": "H1", "indicador": "", "sentido": "Refuerza | Debilita", "plazo": "" }
+  ],
+  "lagunas": [
+    { "laguna": "", "requerimiento": "" }
+  ],
+  "nota_metodologica": ""
+}

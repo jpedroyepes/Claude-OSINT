@@ -87,6 +87,29 @@ jobs:
           grep -q '"JWT"' /tmp/output.jsonl || (echo "FAIL: JWT not detected"; exit 1)
           echo "OK: secret_scan.py smoke test passed"
 
+  ahc-generator:
+    name: Validate generar_ahc.py
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install python-docx openpyxl
+      - name: Generate example case
+        run: |
+          python3 -m py_compile skills/analisis-hipotesis-competencia/scripts/generar_ahc.py
+          python3 skills/analisis-hipotesis-competencia/scripts/generar_ahc.py \
+            skills/analisis-hipotesis-competencia/assets/caso-ejemplo.json --salida /tmp/ahc
+          ls /tmp/ahc/*_informe.docx /tmp/ahc/*_matriz.xlsx
+      - name: Empty template must fail validation
+        run: |
+          if python3 skills/analisis-hipotesis-competencia/scripts/generar_ahc.py \
+            skills/analisis-hipotesis-competencia/assets/caso-plantilla.json --solo-validar; then
+            echo "FAIL: empty template passed validation"; exit 1
+          fi
+
   shellcheck:
     name: Shell script lint
     runs-on: ubuntu-latest
