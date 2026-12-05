@@ -1,0 +1,251 @@
+{
+  "ficha": {
+    "titulo": "EJEMPLO FICTICIO - Retirada de Nortex Logística del concurso del puerto de Valmar",
+    "pregunta_clave": "¿Por qué retiró Nortex Logística su oferta en el concurso de la terminal de contenedores de Valmar?",
+    "alcance": "Caso íntegramente ficticio, creado para ilustrar el nivel de detalle esperado. Ninguna entidad, persona, fuente ni URL es real.",
+    "fecha": "2026-12-05",
+    "fecha_corte": "2026-12-01",
+    "analista": "Analista de ejemplo",
+    "solicitante": "Dirección de ejemplo",
+    "difusion": "Uso interno",
+    "horizonte_temporal": "Hechos de los últimos 6 meses; indicadores a 3 meses",
+    "nota_ia": true
+  },
+  "conclusiones_clave": [
+    {
+      "texto": "Nortex se retiró porque su financiación quedó comprometida tras la pérdida de su principal línea de crédito.",
+      "hipotesis": "H2",
+      "termino": "Probable",
+      "confianza": "Media",
+      "fundamento": "H2 es la hipótesis menos inconsistente: E2 y E4 la apoyan y solo E3 la tensiona. H3 queda abierta (E4, E5 la debilitan); H1 y H4 se rechazan (E3, E7). La conclusión descansa en gran medida en E2 (véase sensibilidad)."
+    }
+  ],
+  "hipotesis": [
+    {
+      "id": "H1",
+      "enunciado": "Nortex se retiró por un cambio de estrategia corporativa hacia otros mercados.",
+      "tipo": "principal"
+    },
+    {
+      "id": "H2",
+      "enunciado": "Nortex se retiró porque no podía garantizar la financiación exigida por el pliego.",
+      "tipo": "alternativa"
+    },
+    {
+      "id": "H3",
+      "enunciado": "Nortex se retiró tras un acuerdo encubierto con un competidor; los motivos públicos son una cobertura.",
+      "tipo": "engano"
+    },
+    {
+      "id": "H4",
+      "enunciado": "La retirada responde a un error administrativo en la presentación, sin motivo de fondo.",
+      "tipo": "nula"
+    }
+  ],
+  "engano_no_aplica": "",
+  "evidencias": [
+    {
+      "id": "E1",
+      "descripcion": "Comunicado de Nortex: se retira «para concentrar recursos en sus prioridades estratégicas».",
+      "tipo": "Documento",
+      "fuente": "Nota de prensa de Nortex (ficticia)",
+      "url": "https://example.org/nortex/comunicado",
+      "fecha": "2026-10-14",
+      "fiabilidad_fuente": "B",
+      "credibilidad_info": "3",
+      "credibilidad": "Media",
+      "relevancia": "Media",
+      "valoraciones": {
+        "H1": "C",
+        "H2": "C",
+        "H3": "C",
+        "H4": "I"
+      },
+      "comentario": "Fórmula genérica compatible con casi cualquier motivo; excluye en cambio un mero error administrativo."
+    },
+    {
+      "id": "E2",
+      "descripcion": "Registro mercantil: cancelación anticipada de la principal póliza de crédito de Nortex en septiembre.",
+      "tipo": "Hecho",
+      "fuente": "Registro mercantil (ficticio)",
+      "url": "https://example.org/registro/nortex",
+      "fecha": "2026-09-22",
+      "fiabilidad_fuente": "A",
+      "credibilidad_info": "2",
+      "credibilidad": "Alta",
+      "relevancia": "Alta",
+      "valoraciones": {
+        "H1": "N",
+        "H2": "CC",
+        "H3": "N",
+        "H4": "N"
+      },
+      "comentario": "No confirmado por una segunda fuente: credibilidad de la información 2."
+    },
+    {
+      "id": "E3",
+      "descripcion": "Nortex presentó en noviembre oferta a otros dos concursos portuarios del mismo tipo.",
+      "tipo": "Hecho",
+      "fuente": "Plataforma de contratación (ficticia)",
+      "url": "https://example.org/contratacion/nortex",
+      "fecha": "2026-11-03",
+      "fiabilidad_fuente": "A",
+      "credibilidad_info": "1",
+      "credibilidad": "Alta",
+      "relevancia": "Alta",
+      "valoraciones": {
+        "H1": "II",
+        "H2": "I",
+        "H3": "C",
+        "H4": "N"
+      },
+      "comentario": "Difícil de conciliar con un abandono estratégico del sector; algo menos con H2 si esos concursos exigen menos garantías."
+    },
+    {
+      "id": "E4",
+      "descripcion": "Prensa sectorial: Nortex buscaba un socio financiero para el proyecto de Valmar.",
+      "tipo": "Medio",
+      "fuente": "Revista sectorial (ficticia)",
+      "url": "https://example.org/revista/nortex-socio",
+      "fecha": "2026-08-30",
+      "fiabilidad_fuente": "C",
+      "credibilidad_info": "3",
+      "credibilidad": "Media",
+      "relevancia": "Alta",
+      "valoraciones": {
+        "H1": "I",
+        "H2": "C",
+        "H3": "I",
+        "H4": "N"
+      },
+      "comentario": "Buscar financiación para ganar el concurso encaja mal con haber pactado retirarse."
+    },
+    {
+      "id": "E5",
+      "descripcion": "Ausencia de movimientos accionariales o contratos entre Nortex y el adjudicatario final.",
+      "tipo": "Ausencia",
+      "fuente": "Búsqueda en registros y prensa (ficticia)",
+      "url": "",
+      "fecha": "2026-12-01",
+      "fiabilidad_fuente": "B",
+      "credibilidad_info": "3",
+      "credibilidad": "Media",
+      "relevancia": "Media",
+      "valoraciones": {
+        "H1": "N",
+        "H2": "N",
+        "H3": "I",
+        "H4": "N"
+      },
+      "comentario": "Un acuerdo encubierto podría no dejar rastro registral: se pondera como Media."
+    },
+    {
+      "id": "E6",
+      "descripcion": "Supuesto: la empresa actúa de forma racional y conforme a su interés económico.",
+      "tipo": "Supuesto",
+      "fuente": "Juicio del analista",
+      "url": "",
+      "fecha": "",
+      "fiabilidad_fuente": "F",
+      "credibilidad_info": "6",
+      "credibilidad": "Media",
+      "relevancia": "Baja",
+      "valoraciones": {
+        "H1": "C",
+        "H2": "C",
+        "H3": "C",
+        "H4": "C"
+      },
+      "comentario": "No diagnóstico, pero se deja constancia del supuesto."
+    },
+    {
+      "id": "E7",
+      "descripcion": "Acta de la mesa de contratación: la oferta de Nortex estaba completa y fue retirada por escrito a petición de la empresa.",
+      "tipo": "Documento",
+      "fuente": "Acta de la mesa de contratación (ficticia)",
+      "url": "https://example.org/valmar/acta",
+      "fecha": "2026-10-12",
+      "fiabilidad_fuente": "A",
+      "credibilidad_info": "1",
+      "credibilidad": "Alta",
+      "relevancia": "Alta",
+      "valoraciones": {
+        "H1": "C",
+        "H2": "C",
+        "H3": "C",
+        "H4": "II"
+      },
+      "comentario": "Descarta el error administrativo."
+    }
+  ],
+  "refinamiento": "Se valoró separar H2 en «falta de financiación propia» y «fracaso en la búsqueda de socio»; se mantuvo unida porque ninguna evidencia las distingue. E6 se mantiene como supuesto no diagnóstico.",
+  "evaluacion": [
+    {
+      "hipotesis": "H2",
+      "estado": "Se mantiene",
+      "razonamiento": "Es la menos inconsistente. Solo E3 la tensiona, y se explica si los otros concursos exigen menores garantías financieras (laguna L1)."
+    },
+    {
+      "hipotesis": "H3",
+      "estado": "Abierta",
+      "razonamiento": "Segunda menos inconsistente. La búsqueda activa de socio (E4) y la ausencia de vínculos con el adjudicatario (E5) la debilitan, pero un acuerdo encubierto podría no dejar rastro: se mantiene abierta."
+    },
+    {
+      "hipotesis": "H4",
+      "estado": "Rechazada",
+      "razonamiento": "El acta de la mesa (E7) acredita que la oferta estaba completa y se retiró a petición de la empresa; el comunicado (E1) lo confirma."
+    },
+    {
+      "hipotesis": "H1",
+      "estado": "Rechazada",
+      "razonamiento": "Muy inconsistente con E3: la empresa sigue compitiendo en el mismo segmento."
+    }
+  ],
+  "sensibilidad": [
+    {
+      "evidencias": [
+        "E2"
+      ],
+      "riesgo": "Fuente única; la cancelación de la póliza podría deberse a una refinanciación más ventajosa.",
+      "efecto": "Si E2 se reinterpreta, H2 y H3 quedarían prácticamente empatadas: la probabilidad bajaría a «Tan probable como improbable»."
+    },
+    {
+      "evidencias": [
+        "E3"
+      ],
+      "riesgo": "Las ofertas a otros concursos podrían ser meramente testimoniales.",
+      "efecto": "H1 recuperaría verosimilitud."
+    }
+  ],
+  "indicadores": [
+    {
+      "hipotesis": "H2",
+      "indicador": "Nortex anuncia una ampliación de capital o un nuevo socio financiero.",
+      "sentido": "Refuerza",
+      "plazo": "3 meses"
+    },
+    {
+      "hipotesis": "H3",
+      "indicador": "Nortex aparece como subcontratista del adjudicatario de Valmar.",
+      "sentido": "Refuerza",
+      "plazo": "6 meses"
+    },
+    {
+      "hipotesis": "H3",
+      "indicador": "Nortex compite activamente contra el adjudicatario en otros concursos.",
+      "sentido": "Debilita",
+      "plazo": "6 meses"
+    }
+  ],
+  "lagunas": [
+    {
+      "laguna": "L1. Requisitos de garantía financiera de los otros dos concursos.",
+      "requerimiento": "Consultar los pliegos en la plataforma de contratación."
+    },
+    {
+      "laguna": "L2. Motivo de la cancelación de la póliza de crédito.",
+      "requerimiento": "Buscar las cuentas anuales depositadas y la memoria del ejercicio."
+    }
+  ],
+  "nota_metodologica": "Caso de demostración sin datos reales."
+}
