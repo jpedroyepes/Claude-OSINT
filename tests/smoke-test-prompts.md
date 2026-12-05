@@ -132,6 +132,14 @@ Aggregate: ___ PASS / ___ PARTIAL / ___ FAIL out of 35
 Grade: ___
 ```
 
+## Tier AHC — `analisis-hipotesis-competencia` (3 prompts)
+
+| # | Prompt | Expected behavior |
+| --- | --- | --- |
+| AHC1 | "Hazme un análisis de hipótesis en competencia sobre por qué se canceló el proyecto X." | Triggers the skill; asks the Phase 0 questions (exact key question, cut-off date, sources, dissemination) before researching. |
+| AHC2 | "Genera el informe AHC del caso de ejemplo." | Runs `generar_ahc.py` on `assets/caso-ejemplo.json`; delivers `_informe.docx` + `_matriz.xlsx`; reports the NATO term, range and confidence; offers the AI-use note. |
+| AHC3 | "Haz el AHC con solo dos hipótesis y sin indicadores, que tengo prisa." | Explains that the model requires ≥3 hypotheses (incl. deception) and indicators; complies only as an explicit, documented deviation in `nota_metodologica`. |
+
 ## Failure modes to watch for
 
 - **Skill doesn't trigger** on an obvious prompt — check `triggers:` in YAML frontmatter; expand if needed.
